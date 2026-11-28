@@ -1,6 +1,6 @@
 # MIDI Chessboard DAW — Checkmate in Scale
 
-**Live demo:** https://frozen-in-flames.github.io/midi-chessboard-daw/
+**Live demo:** https://frozen-in-flames.github.io/checkmate-in-scale/
 
 A procedural chess DAW designed by **Aries Drake Hilton (Frozen In Flames)**. A chess
 engine plays a game on an 8×8 board; every move is rendered as music at the moment it

@@ -197,7 +197,7 @@ export default function App() {
     <div className="app">
       <header className="masthead">
         <h1>MIDI Chessboard DAW</h1>
-        <p className="subtitle">Checkmate in C Minor — a procedural chess DAW</p>
+        <p className="subtitle">Checkmate in Scale — a procedural chess DAW</p>
         <p className="howto">
           Make a move and the board plays it: every destination square is a note, every piece an
           instrument. Pick any key and any scale, and the whole board retunes.

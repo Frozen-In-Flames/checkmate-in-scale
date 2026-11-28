@@ -1,4 +1,4 @@
-# MIDI Chessboard DAW — Checkmate in C Minor
+# MIDI Chessboard DAW — Checkmate in Scale
 
 **Live demo:** https://frozen-in-flames.github.io/midi-chessboard-daw/
 

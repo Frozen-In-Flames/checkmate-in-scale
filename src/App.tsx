@@ -196,8 +196,8 @@ export default function App() {
   return (
     <div className="app">
       <header className="masthead">
-        <h1>MIDI Chessboard DAW</h1>
-        <p className="subtitle">Checkmate in Scale — a procedural chess DAW</p>
+        <h1>Checkmate in Scale</h1>
+        <p className="subtitle">A procedural DAW on a MIDI chessboard</p>
         <p className="howto">
           Make a move and the board plays it: every destination square is a note, every piece an
           instrument. Pick any key and any scale, and the whole board retunes.
@@ -208,6 +208,9 @@ export default function App() {
         <section className="board-column">
           <div className="status-bar">
             <span className="status">{status}</span>
+            <span className="now-key">
+              Now playing in {params.scaleKey} {SCALES[params.scaleId].name}
+            </span>
             <span className="now-note">
               {log.length > 0
                 ? `Last note: ${log[log.length - 1].noteName} · ${log[log.length - 1].freq.toFixed(1)} Hz`
@@ -310,8 +313,8 @@ export default function App() {
             </label>
           </div>
           <p className="scale-readout">
-            Now playing in {params.scaleKey} {SCALES[params.scaleId].name}. The original build was
-            fixed to the C minor pentatonic ladder; that sound is the default above.
+            The original build was fixed to the C minor pentatonic ladder; that sound is the
+            default above. Every other key and scale is new range the board can now play in.
           </p>
 
           <label className="slider">
